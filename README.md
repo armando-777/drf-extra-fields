@@ -659,7 +659,7 @@ MEDIA_ROOT = BASE_DIR / "files"
     Al acceder a la URL:  http://127.0.0.1:8000/api/
     se despliega la interfaz navegable de Django REST Framework.
 
-![imagendeFork](docs/IMAGES/ARMANDO_0.png)
+![imagendeFork](docs/IMAGES/CAP_INTEGRACION_0.png)
 
     En esta pantalla aparecen los endpoints registrados en el router:
 
@@ -672,31 +672,31 @@ MEDIA_ROOT = BASE_DIR / "files"
  - URL -> QR
     Muestra el formulario en la interfaz de DRF antes de presionar POST. Aquí se introducen los datos del negocio (nombre, dirección, teléfono) y la URL que se convertirá en código QR.
 
-![imagendeFork](docs/IMAGES/ARMANDO_1.png)
+![imagendeFork](docs/IMAGES/CAP_INTEGRACION_1.png)
 
     Muestra la respuesta de la API después de presionar POST.
     Los mismos datos aparecen en el resultado junto con el campo url_qr, que ahora contiene la ruta al archivo PNG generado. Ese archivo es el código QR que puede ser escaneado con un celular.
 
-![imagendeFork](docs/IMAGES/ARMANDO_2.png)
+![imagendeFork](docs/IMAGES/CAP_INTEGRACION_2.png)
 
-![imagendeFork](docs/IMAGES/ARMANDO_3.png)
+![imagendeFork](docs/IMAGES/CAP_INTEGRACION_3.png)
 
  * WIFI -> QR
 
     Se ingresan los datos de la red WiFi: ssid, password, tipo de seguridad (WPA, WEP o nopass) y el resto de información de la universidad. Todo esto se hace antes de ejecutar el POST.
 
-![imagendeFork](docs/IMAGES/ARMANDO_1.1.png)
+![imagendeFork](docs/IMAGES/CAP_INTEGRACION_1.1.png)
 
     Tras enviar el POST, la API devuelve los datos guardados y un campo wifi_qr que contiene la ubicación del PNG generado. Al escanear ese QR, un dispositivo puede conectarse automáticamente a la red WiFi configurada.
 
-![imagendeFork](docs/IMAGES/ARMANDO_1.2.png)
+![imagendeFork](docs/IMAGES/CAP_INTEGRACION_1.2.png)
 
  * VCARD -> QR
 
     Se completan los campos de contacto (name, phone, email) junto con los datos de la persona. Esta captura corresponde al estado antes de enviar la petición POST.
 
- ![imagendeFork](docs/IMAGES/ARMANDO_2.1.png)
+ ![imagendeFork](docs/IMAGES/CAP_INTEGRACION_2.1.png)
 
     Después del POST, la API devuelve el registro completo con un campo vcard_qr. Este QR contiene toda la información en formato vCard y, al escanearlo, el celular ofrece guardar el contacto directamente en la agenda.
     
- ![imagendeFork](docs/IMAGES/ARMANDO_2.2.png)
+ ![imagendeFork](docs/IMAGES/CAP_INTEGRACION_2.2.png)
